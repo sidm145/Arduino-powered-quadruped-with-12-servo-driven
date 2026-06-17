@@ -1,0 +1,12 @@
+Spider Robot 3D Printing Parts
+
+body_d.stl      x1  (Body - Bottom)
+body_u.stl      x1  (Body - Top)
+coxa_l.stl      x2  (Coxa - Left)
+coxa_r.stl      x2  (Coxa - Right)
+femur_1.stl     x4  (Femur)
+tibia_l.stl     x2  (Tibia - Left)
+tibia_r.stl     x2  (Tibia - Right)
+s_hold.stl      x8  (Servo Holder)
+
+Total: 22 parts
